@@ -17,6 +17,23 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
+  "build": {
+    "appId": "com.nitda-lab.fret-log",
+    "productName": "FretLog",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "out/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
   "devDependencies": {
     "@electron-toolkit/tsconfig": "^1.0.1",
     "@types/node": "^20.14.8",
